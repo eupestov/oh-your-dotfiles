@@ -15,3 +15,5 @@ fi
 if [ ! -z "$BREW_PATH" ]; then
   export PATH="${BREW_PATH}${PATH}"
 fi
+
+export PATH="${HOMEBREW_PREFIX}/opt/openssl/bin:$PATH"
